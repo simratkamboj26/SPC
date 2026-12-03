@@ -1,0 +1,16 @@
+/* Description: Reads an integer and determine whether it is a positive power of two. */
+#include <stdio.h>
+int main()
+{
+  int n;
+  scanf("%d",&n);
+  if(n>0 && (n&(n-1))==0)
+  {
+    printf("Yes");
+  }
+  else
+  {
+    printf("No");
+  }
+  return 0;
+}
