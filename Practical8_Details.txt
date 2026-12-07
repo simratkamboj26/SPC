@@ -1,0 +1,28 @@
+PRACTICAL 8 – READS THREE DECIMAL NUMBERS AND PRINT EACH TO TWO DECIMAL PLACES
+
+SOURCE FILE
+Practical8.c
+
+AIM
+Reads three decimal numbers and print each to two decimal places.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- %.2f %.2f %.2f
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

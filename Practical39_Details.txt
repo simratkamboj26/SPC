@@ -1,0 +1,34 @@
+PRACTICAL 39 – INPUTS AND OUTPUT OF STUDENT DETAILS
+
+SOURCE FILE
+Practical39.c
+
+AIM
+Inputs and Output of Student Details
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. Array element(s) are accessed by index to process a collection of values.
+3. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- Enter name:
+- Enter age:
+- Enter marks in three subjects:
+- Student Details
+- Name: %s
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- Arrays are used to store multiple values.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

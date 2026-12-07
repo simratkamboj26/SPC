@@ -1,0 +1,26 @@
+PRACTICAL 44 – PRINTS "HAVE A GOOD DAY."
+
+SOURCE FILE
+Practical44.c
+
+AIM
+Prints "Have a good day.".
+
+WORKING / LOGIC
+1. The program performs the calculation or output operation directly in main().
+2. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- Have a good day.
+
+IMPORTANT C CONCEPTS USED
+- printf() is used to display output.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- Pointer or dereference syntax appears in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

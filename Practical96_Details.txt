@@ -1,0 +1,32 @@
+PRACTICAL 96 – SUM AND AVERAGE OF ARRAY ELEMENTS
+
+SOURCE FILE
+Practical96.c
+
+AIM
+Sum and Average of Array Elements
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+3. Array element(s) are accessed by index to process a collection of values.
+4. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- %.2f
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- Arrays are used to store multiple values.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

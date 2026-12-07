@@ -1,0 +1,43 @@
+PRACTICAL 92 – MENU DRIVEN STRING FUNCTIONS - STRLEN STRCAT STRCPY STRCMP STRREV
+
+SOURCE FILE
+Practical92.c
+
+AIM
+Menu Driven String Functions - strlen strcat strcpy strcmp strrev
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It evaluates the relevant condition(s) or selected case to decide which calculation or output path to use.
+3. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+4. Array element(s) are accessed by index to process a collection of values.
+5. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- ===== String Menu =====
+- 1. Length (strlen)
+- 2. Concatenate (strcat)
+- 3. Copy (strcpy)
+- 4. Compare (strcmp)
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- A line/string input function is used to read text.
+- for loops repeat operations over a controlled range.
+- A while loop repeats while its condition remains true.
+- A do-while loop executes its body before checking the condition.
+- if/else decision-making selects actions based on conditions.
+- A switch statement selects an operation based on a value.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- Arrays are used to store multiple values.
+- Pointer or dereference syntax appears in the source.
+- The program uses standard string-handling functions.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

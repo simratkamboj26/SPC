@@ -1,0 +1,38 @@
+PRACTICAL 14 – STRUCTURE FOR STUDENT DETAILS
+
+SOURCE FILE
+Practical14.c
+
+AIM
+Structure for Student Details
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+3. Related information is stored in structure fields and accessed through structure variables.
+4. Array element(s) are accessed by index to process a collection of values.
+5. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- Enter number of students:
+- Student %d
+- Roll:
+- Name:
+- Marks:
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- A structure groups related data fields under one type.
+- Arrays are used to store multiple values.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

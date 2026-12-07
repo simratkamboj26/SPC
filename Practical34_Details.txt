@@ -1,0 +1,33 @@
+PRACTICAL 34 – READS N AND CALCULATE SEPARATELY THE SUMS OF EVEN AND ODD INTEGERS FROM 1 THROUGH N
+
+SOURCE FILE
+Practical34.c
+
+AIM
+Reads n and calculate separately the sums of even and odd integers from 1 through n.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It evaluates the relevant condition(s) or selected case to decide which calculation or output path to use.
+3. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+4. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- Even Sum = %lld
+- Odd Sum = %lld
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- if/else decision-making selects actions based on conditions.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

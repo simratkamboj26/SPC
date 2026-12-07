@@ -1,0 +1,29 @@
+PRACTICAL 79 – READS A FOUR-DIGIT NUMBER AND REPORT WHETHER IT IS EQUAL TO ITS REVERSED FORM
+
+SOURCE FILE
+Practical79.c
+
+AIM
+Reads a four-digit number and report whether it is equal to its reversed form.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- Equal
+- Not Equal
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.
