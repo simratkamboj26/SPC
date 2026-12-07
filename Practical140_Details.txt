@@ -1,0 +1,37 @@
+PRACTICAL 140 – EMPLOYEE DETAILS USING STRUCTURES
+
+SOURCE FILE
+Practical140.c
+
+AIM
+The program defines an employee structure containing name, age, ID, basic pay, allowances, and an embedded date-of-birth structure. It accepts details for multiple employees and then displays each employee's information, including gross pay calculated as basic pay plus allowances. The arrays are indexed from 1 in the input loop, which is worth noting when reviewing the program's bounds.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+3. Related information is stored in structure fields and accessed through structure variables.
+4. Array element(s) are accessed by index to process a collection of values.
+5. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- how many employees
+- enter the name of employee %d
+- enter the date of birth of employee %d
+- enter the age of employee %d
+- enter the id of employee %d
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- The program defines one or more user-defined functions.
+- A structure groups related data fields under one type.
+- Arrays are used to store multiple values.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

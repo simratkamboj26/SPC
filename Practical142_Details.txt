@@ -1,0 +1,36 @@
+PRACTICAL 142 – SMALLEST ELEMENT IN AN ARRAY USING A POINTER
+
+SOURCE FILE
+Practical142.c
+
+AIM
+The program reads the number of array elements and their values, then uses an integer pointer to traverse the array. It initializes the smallest value from the first element and compares subsequent elements to find and print the minimum.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It evaluates the relevant condition(s) or selected case to decide which calculation or output path to use.
+3. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+4. Array element(s) are accessed by index to process a collection of values.
+5. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- size of an array
+- Array elements
+- %5d
+- Smallest Element is %5d
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- if/else decision-making selects actions based on conditions.
+- The program defines one or more user-defined functions.
+- Arrays are used to store multiple values.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

@@ -1,0 +1,27 @@
+PRACTICAL 153 – AREA OF A CIRCLE
+
+SOURCE FILE
+Practical153.c
+
+AIM
+The program reads the radius of a circle and calculates its area using πr², with π approximated as 3.14. The area is displayed to two decimal places.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- value of radius=
+- area=%.2f
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

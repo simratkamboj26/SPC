@@ -1,0 +1,31 @@
+PRACTICAL 137 – GROCERY BILL CALCULATION
+
+SOURCE FILE
+Practical137.c
+
+AIM
+The program reads the price and quantity of three grocery items—biscuits, chocolates, and Kurkure—and calculates each item's total by multiplying its rate by its quantity. It prints the item-wise bill in a tabular format. The source code does not apply GST.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- enter the price of biscuits and quantity of packet
+- enter the price of chocolates and quantity of chocolate
+- enter the price of packets and quantity of packet
+- _________________EASY DAY_________________
+- item  rate  quantity total
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- The program defines one or more user-defined functions.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

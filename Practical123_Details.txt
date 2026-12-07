@@ -1,0 +1,32 @@
+PRACTICAL 123 – ADDS TWO COMPLEX NUMBERS USING STRUCTURE
+
+SOURCE FILE
+Practical123.c
+
+AIM
+Adds Two Complex Numbers using Structure
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. Related information is stored in structure fields and accessed through structure variables.
+3. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- Enter first complex number (real imag):
+- Enter second complex number (real imag):
+- Sum = %.2f + %.2fi
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- A structure groups related data fields under one type.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

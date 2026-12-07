@@ -1,0 +1,29 @@
+PRACTICAL 124 – READS TWO INTEGERS AND REPORT WHETHER THEY ARE EQUAL
+
+SOURCE FILE
+Practical124.c
+
+AIM
+Reads two integers and report whether they are equal.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- Equal
+- Not Equal
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- return is used to send a value back from a function or finish main().
+- The program defines one or more user-defined functions.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

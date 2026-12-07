@@ -1,0 +1,25 @@
+PRACTICAL 161 – DISPLAY CURRENT DATE AND TIME
+
+SOURCE FILE
+Practical161.c
+
+AIM
+The program obtains the current calendar time using time(NULL), converts it to a readable string with ctime, and prints it.
+
+WORKING / LOGIC
+1. The program performs the calculation or output operation directly in main().
+2. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- print current time is %s
+
+IMPORTANT C CONCEPTS USED
+- printf() is used to display output.
+- The program defines one or more user-defined functions.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

@@ -1,0 +1,29 @@
+PRACTICAL 154 – AREA OF A RECTANGLE
+
+SOURCE FILE
+Practical154.c
+
+AIM
+The program reads the length and breadth of a rectangle, multiplies them, and displays the calculated area.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- value of length=
+- value of breadth=
+- area=%d
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- The program defines one or more user-defined functions.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

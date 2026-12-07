@@ -1,0 +1,37 @@
+PRACTICAL 149 – CAR DETAILS USING STRUCTURES
+
+SOURCE FILE
+Practical149.c
+
+AIM
+The program defines a car structure with fields for name, model, price, mileage, and colour. It accepts details for three cars and displays each car's information in a formatted layout.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+3. Related information is stored in structure fields and accessed through structure variables.
+4. Array element(s) are accessed by index to process a collection of values.
+5. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- enter the name of CAR 1
+- enter the model of CAR 1
+- enter the price of CAR 1
+- enter the mileage of CAR 1
+- enter the color of CAR 1
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- The program defines one or more user-defined functions.
+- A structure groups related data fields under one type.
+- Arrays are used to store multiple values.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

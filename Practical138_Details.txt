@@ -1,0 +1,29 @@
+PRACTICAL 138 – FIBONACCI SERIES
+
+SOURCE FILE
+Practical138.c
+
+AIM
+The program asks for the number of terms and prints that many terms of the Fibonacci sequence. It starts with 0 and 1. In each loop, it prints the current term, calculates the next term as the sum of the previous two, and shifts the values forward.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+3. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- enter the number of terms:
+- Fabonacci Series:
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- The program defines one or more user-defined functions.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

@@ -1,0 +1,35 @@
+PRACTICAL 160 – CHARACTER, WORD AND WHITESPACE COUNTER
+
+SOURCE FILE
+Practical160.c
+
+AIM
+The program reads a line of text and scans its characters after converting each character to lowercase. It counts vowels, consonants, digits, spaces, words, and other characters, then prints the totals. The code uses ctype and string-related functions.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It evaluates the relevant condition(s) or selected case to decide which calculation or output path to use.
+3. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+4. Array element(s) are accessed by index to process a collection of values.
+5. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- enter a line
+- total number of:
+- vowels = %d
+- consonants = %d
+- numeric digits = %d
+
+IMPORTANT C CONCEPTS USED
+- printf() is used to display output.
+- A line/string input function is used to read text.
+- A while loop repeats while its condition remains true.
+- if/else decision-making selects actions based on conditions.
+- The program defines one or more user-defined functions.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

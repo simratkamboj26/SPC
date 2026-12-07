@@ -1,0 +1,35 @@
+PRACTICAL 159 – MENU-DRIVEN CALCULATOR
+
+SOURCE FILE
+Practical159.c
+
+AIM
+The program displays a menu for operations such as factorial, addition, subtraction, multiplication, division, squares, and exit. It uses a switch statement to run the selected operation and takes the required input for that operation. Division includes a check to avoid a zero divisor.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It evaluates the relevant condition(s) or selected case to decide which calculation or output path to use.
+3. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+4. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- 1. factorial 2. addition 3. subtraction
+- 4. multiplication 5. division 6. squares 7. exit
+- enter your choice......
+- enter any positive manageable number
+- factorial is %d
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- A while loop repeats while its condition remains true.
+- A switch statement selects an operation based on a value.
+- Pointer or dereference syntax appears in the source.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

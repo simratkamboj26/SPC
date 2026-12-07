@@ -1,0 +1,31 @@
+PRACTICAL 145 – PROFIT OR LOSS CALCULATION
+
+SOURCE FILE
+Practical145.c
+
+AIM
+The program reads the purchase price and selling price. If the selling price is greater, it calculates and displays the profit; otherwise, it calculates and displays the loss. When both prices are equal, the current code follows the loss branch and displays a loss of zero.
+
+WORKING / LOGIC
+1. The program first reads the value(s) required for the task from standard input.
+2. It evaluates the relevant condition(s) or selected case to decide which calculation or output path to use.
+3. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- enter the purchase price
+- enter the sales price
+- shopkeeper is in profit and the profit is %d
+- shopkeeper is in loss and the loss is %d
+
+IMPORTANT C CONCEPTS USED
+- scanf() is used to accept input.
+- printf() is used to display output.
+- if/else decision-making selects actions based on conditions.
+- The program defines one or more user-defined functions.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.

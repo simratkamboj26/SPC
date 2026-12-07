@@ -1,0 +1,31 @@
+PRACTICAL 141 – DISPLAYING ARRAY ELEMENT ADDRESSES
+
+SOURCE FILE
+Practical141.c
+
+AIM
+The program declares global arrays of int, float, and double. It prints a table showing the memory addresses of corresponding elements from each array using the address-of operator (&). The displayed values are addresses, not the stored numeric array values.
+
+WORKING / LOGIC
+1. It uses loop(s) to repeat the required calculation, comparison, traversal, or printing operation.
+2. Array element(s) are accessed by index to process a collection of values.
+3. Finally, printf() displays the calculated result or requested information.
+
+INPUT / OUTPUT PROMPTS FOUND IN THE CODE
+- Integer  Float  Double
+- ==============================================================
+- Element %d: %d  %d  %d
+- ==============================================================
+
+IMPORTANT C CONCEPTS USED
+- printf() is used to display output.
+- for loops repeat operations over a controlled range.
+- The program defines one or more user-defined functions.
+- Arrays are used to store multiple values.
+- Bitwise/shift operators appear in the source.
+
+RESULT
+The program demonstrates the task described above using the logic implemented in the supplied C source file.
+
+NOTE
+This explanation describes the uploaded source as written; it does not modify or correct the program.
